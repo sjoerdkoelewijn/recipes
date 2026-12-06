@@ -45,6 +45,15 @@
     "baseWeightGrams": 1700
   },
   {
+    "slug": "drie-in-de-pan-gisboffers",
+    "title": "Drie in de pan (gisboffers)",
+    "image": "images/drie-in-de-pan-gisboffers.jpg",
+    "tags": [
+      "zoet"
+    ],
+    "baseWeightGrams": 862
+  },
+  {
     "slug": "amandelcroissant-blondies-glutenvrij",
     "title": "Frangipane Blondies",
     "image": "images/amandelcroissant-blondies-glutenvrij.jpg",
